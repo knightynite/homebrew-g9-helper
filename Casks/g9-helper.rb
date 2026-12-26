@@ -11,7 +11,10 @@ cask "g9-helper" do
 
   app "G9 Helper.app"
 
+  uninstall quit: "com.hidpi.virtualdisplay"
+
   zap trash: [
+    "~/Library/LaunchAgents/com.hidpi.g9helper.plist",
     "~/Library/Preferences/com.hidpi.virtualdisplay.plist",
     "/tmp/g9helper.log",
   ]
