@@ -1,6 +1,6 @@
 cask "g9-helper" do
-  version "1.3.1"
-  sha256 "f56319b3c4b30c31aedbc388c8fa870c5b46ac2b64f726ac1ce833039bad7c22"
+  version "1.3.2"
+  sha256 "cef4c7b6ddb587dc99106e4cfee06b4ad6665326262f288f2aef0bf36b30f1ad"
 
   url "https://github.com/knightynite/HiDPIVirtualDisplay/releases/download/v#{version}/G9.Helper-v#{version}.dmg"
   name "G9 Helper"
